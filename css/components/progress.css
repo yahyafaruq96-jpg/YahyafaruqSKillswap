@@ -1,0 +1,188 @@
+/* ==========================================================
+   SkillSwap V2
+   Component : Progress
+   Version   : 1.0
+========================================================== */
+
+/* ==========================================================
+   Progress Container
+========================================================== */
+
+.progress{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.progress-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    font-size:14px;
+
+    font-weight:var(--font-medium);
+
+    color:var(--text-secondary);
+
+}
+
+/* ==========================================================
+   Progress Bar
+========================================================== */
+
+.progress-bar{
+
+    width:100%;
+
+    height:10px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:var(--radius-pill);
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+/* ==========================================================
+   Progress Fill
+========================================================== */
+
+.progress-fill{
+
+    height:100%;
+
+    width:0;
+
+    background:var(--brand-gradient);
+
+    border-radius:inherit;
+
+    transition:width .5s ease;
+
+}
+
+/* ==========================================================
+   Animated Gradient
+========================================================== */
+
+.progress-fill::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.35),
+        transparent
+    );
+
+    animation:progress-shine 2s infinite;
+
+}
+
+/* ==========================================================
+   Sizes
+========================================================== */
+
+.progress-sm .progress-bar{
+
+    height:6px;
+
+}
+
+.progress-md .progress-bar{
+
+    height:10px;
+
+}
+
+.progress-lg .progress-bar{
+
+    height:16px;
+
+}
+
+/* ==========================================================
+   Variants
+========================================================== */
+
+.progress-success .progress-fill{
+
+    background:var(--success);
+
+}
+
+.progress-warning .progress-fill{
+
+    background:var(--warning);
+
+}
+
+.progress-danger .progress-fill{
+
+    background:var(--danger);
+
+}
+
+/* ==========================================================
+   Glow
+========================================================== */
+
+.progress-glow .progress-fill{
+
+    box-shadow:var(--shadow-blue);
+
+}
+
+/* ==========================================================
+   Percentage
+========================================================== */
+
+.progress-value{
+
+    color:var(--text-primary);
+
+    font-weight:600;
+
+}
+
+/* ==========================================================
+   Animation
+========================================================== */
+
+@keyframes progress-shine{
+
+    0%{
+
+        transform:translateX(-100%);
+
+    }
+
+    100%{
+
+        transform:translateX(200%);
+
+    }
+
+}

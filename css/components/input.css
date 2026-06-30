@@ -1,0 +1,169 @@
+/* ==========================================================
+   SkillSwap V2
+   Component : Input
+   Version   : 1.0
+========================================================== */
+
+/* ==========================================================
+   Input Group
+========================================================== */
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    width:100%;
+    margin-bottom:20px;
+}
+
+/* ==========================================================
+   Label
+========================================================== */
+
+.input-label{
+    font-size:14px;
+    font-weight:500;
+    color:var(--text-secondary);
+}
+
+/* ==========================================================
+   Wrapper
+========================================================== */
+
+.input-wrapper{
+    position:relative;
+    width:100%;
+}
+
+/* ==========================================================
+   Input
+========================================================== */
+
+.input{
+    width:100%;
+    height:var(--input-height);
+
+    padding:0 18px;
+
+    border-radius:var(--input-radius);
+
+    border:1px solid var(--border-color);
+
+    background:var(--bg-card);
+
+    color:var(--text-primary);
+
+    font-size:var(--text-md);
+
+    transition:all var(--transition-normal);
+
+    outline:none;
+
+    backdrop-filter:blur(var(--glass-blur));
+}
+
+/* ==========================================================
+   Placeholder
+========================================================== */
+
+.input::placeholder{
+
+    color:var(--text-muted);
+
+}
+
+/* ==========================================================
+   Focus
+========================================================== */
+
+.input:focus{
+
+    border-color:var(--brand-primary);
+
+    box-shadow:var(--shadow-blue);
+
+}
+
+/* ==========================================================
+   Disabled
+========================================================== */
+
+.input:disabled{
+
+    opacity:.6;
+
+    cursor:not-allowed;
+
+}
+
+/* ==========================================================
+   Error
+========================================================== */
+
+.input-error{
+
+    border-color:var(--danger);
+
+}
+
+.input-error-message{
+
+    color:var(--danger);
+
+    font-size:13px;
+
+}
+
+/* ==========================================================
+   Success
+========================================================== */
+
+.input-success{
+
+    border-color:var(--success);
+
+}
+
+/* ==========================================================
+   Icon
+========================================================== */
+
+.input-icon{
+
+    position:absolute;
+
+    top:50%;
+
+    left:18px;
+
+    transform:translateY(-50%);
+
+    color:var(--text-muted);
+
+}
+
+.input-icon + .input{
+
+    padding-left:48px;
+
+}
+
+/* ==========================================================
+   Password Toggle
+========================================================== */
+
+.password-toggle{
+
+    position:absolute;
+
+    right:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    color:var(--text-muted);
+
+}

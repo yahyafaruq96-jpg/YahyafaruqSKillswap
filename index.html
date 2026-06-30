@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSwap - AI Powered Skill Exchange</title>
+    
+    <!-- Redirect ke landing page -->
+    <meta http-equiv="refresh" content="0; url=pages/landing/index.html">
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0a0a0a;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .loader {
+            text-align: center;
+        }
+        .loader h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        .loader p {
+            color: #888;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <h1>SkillSwap</h1>
+        <p>Loading...</p>
+    </div>
+    
+    <script>
+        // Redirect otomatis
+        setTimeout(() => {
+            window.location.href = 'pages/landing/index.html';
+        }, 100);
+    </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+@import url("./variables.css");
+@import url("./reset.css");
+@import url("./typography.css");
+@import url("./utilities.css");
+@import url("./animations.css");
+@import url("./layout.css");
+
+body{
+
+background:var(--bg-primary);
+
+overflow-x:hidden;
+
+}

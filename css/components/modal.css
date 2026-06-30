@@ -1,0 +1,167 @@
+/* ==========================================================
+   SkillSwap V2
+   Component : Modal
+   Version   : 1.0
+========================================================== */
+
+/* ==========================================================
+   Overlay
+========================================================== */
+
+.modal{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.65);
+
+    backdrop-filter:blur(10px);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:all var(--transition-normal);
+
+    z-index:var(--z-modal);
+
+}
+
+/* ==========================================================
+   Show
+========================================================== */
+
+.modal.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+/* ==========================================================
+   Modal Box
+========================================================== */
+
+.modal-content{
+
+    width:90%;
+
+    max-width:520px;
+
+    background:var(--bg-card);
+
+    border:1px solid var(--border-color);
+
+    border-radius:var(--radius-lg);
+
+    backdrop-filter:blur(var(--glass-blur));
+
+    box-shadow:var(--shadow-lg);
+
+    overflow:hidden;
+
+    transform:scale(.9);
+
+    transition:all var(--transition-normal);
+
+}
+
+.modal.show .modal-content{
+
+    transform:scale(1);
+
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.modal-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 24px;
+
+    border-bottom:1px solid var(--border-color);
+
+}
+
+.modal-title{
+
+    font-size:var(--text-xl);
+
+    font-weight:var(--font-semibold);
+
+    color:var(--text-primary);
+
+}
+
+/* ==========================================================
+   Close Button
+========================================================== */
+
+.modal-close{
+
+    background:none;
+
+    border:none;
+
+    color:var(--text-secondary);
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:var(--transition-fast);
+
+}
+
+.modal-close:hover{
+
+    color:var(--text-primary);
+
+    transform:rotate(90deg);
+
+}
+
+/* ==========================================================
+   Body
+========================================================== */
+
+.modal-body{
+
+    padding:24px;
+
+    color:var(--text-secondary);
+
+}
+
+/* ==========================================================
+   Footer
+========================================================== */
+
+.modal-footer{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:12px;
+
+    padding:20px 24px;
+
+    border-top:1px solid var(--border-color);
+
+}

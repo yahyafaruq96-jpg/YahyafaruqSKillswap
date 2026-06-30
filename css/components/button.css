@@ -1,0 +1,287 @@
+/* ==========================================================
+   SkillSwap V2
+   Component : Button
+   Version   : 1.0
+========================================================== */
+
+/* ==========================================================
+   Base Button
+========================================================== */
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+
+    min-width:140px;
+    height:var(--button-height);
+
+    padding:0 24px;
+
+    border:none;
+    border-radius:var(--button-radius);
+
+    font-size:var(--text-md);
+    font-weight:var(--font-medium);
+
+    cursor:pointer;
+
+    transition:all var(--transition-normal);
+
+    user-select:none;
+
+    white-space:nowrap;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* ==========================================================
+   Hover Animation
+========================================================== */
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.btn:active{
+    transform:scale(.97);
+}
+
+/* ==========================================================
+   Primary
+========================================================== */
+
+.btn-primary{
+
+    background:var(--brand-primary);
+
+    color:var(--text-primary);
+
+    box-shadow:var(--shadow-blue);
+
+}
+
+.btn-primary:hover{
+
+    background:var(--brand-primary-light);
+
+}
+
+/* ==========================================================
+   Secondary
+========================================================== */
+
+.btn-secondary{
+
+    background:var(--bg-card);
+
+    border:1px solid var(--border-color);
+
+    color:var(--text-primary);
+
+}
+
+.btn-secondary:hover{
+
+    background:var(--bg-card-hover);
+
+}
+
+/* ==========================================================
+   Outline
+========================================================== */
+
+.btn-outline{
+
+    background:transparent;
+
+    border:2px solid var(--brand-primary);
+
+    color:var(--brand-primary);
+
+}
+
+.btn-outline:hover{
+
+    background:var(--brand-primary);
+
+    color:white;
+
+}
+
+/* ==========================================================
+   Success
+========================================================== */
+
+.btn-success{
+
+    background:var(--success);
+
+    color:white;
+
+}
+
+.btn-success:hover{
+
+    filter:brightness(1.1);
+
+}
+
+/* ==========================================================
+   Danger
+========================================================== */
+
+.btn-danger{
+
+    background:var(--danger);
+
+    color:white;
+
+}
+
+.btn-danger:hover{
+
+    filter:brightness(1.1);
+
+}
+
+/* ==========================================================
+   Sizes
+========================================================== */
+
+.btn-sm{
+
+    height:42px;
+
+    padding:0 18px;
+
+    font-size:14px;
+
+}
+
+.btn-md{
+
+    height:52px;
+
+}
+
+.btn-lg{
+
+    height:60px;
+
+    padding:0 34px;
+
+    font-size:18px;
+
+}
+
+/* ==========================================================
+   Full Width
+========================================================== */
+
+.btn-block{
+
+    width:100%;
+
+}
+
+/* ==========================================================
+   Icon
+========================================================== */
+
+.btn i{
+
+    font-size:18px;
+
+}
+
+/* ==========================================================
+   Disabled
+========================================================== */
+
+.btn:disabled{
+
+    opacity:.55;
+
+    cursor:not-allowed;
+
+    transform:none;
+
+    box-shadow:none;
+
+}
+
+/* ==========================================================
+   Loading
+========================================================== */
+
+.btn-loading{
+
+    pointer-events:none;
+
+}
+
+.btn-loading::after{
+
+    content:"";
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    border:3px solid rgba(255,255,255,.3);
+
+    border-top-color:white;
+
+    animation:button-loading .8s linear infinite;
+
+}
+
+/* ==========================================================
+   Ripple
+========================================================== */
+
+.btn .ripple{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    transform:scale(0);
+
+    animation:ripple .6s linear;
+
+    background:rgba(255,255,255,.4);
+
+}
+
+/* ==========================================================
+   Keyframes
+========================================================== */
+
+@keyframes button-loading{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes ripple{
+
+    to{
+
+        transform:scale(4);
+
+        opacity:0;
+
+    }
+
+}

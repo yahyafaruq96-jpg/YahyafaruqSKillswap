@@ -1,0 +1,195 @@
+/* ==========================================================
+   SkillSwap V2
+   Component : Toast
+   Version   : 1.0
+========================================================== */
+
+/* ==========================================================
+   Toast Container
+========================================================== */
+
+.toast-container{
+
+    position:fixed;
+
+    top:24px;
+
+    right:24px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+    z-index:var(--z-toast);
+
+}
+
+/* ==========================================================
+   Base Toast
+========================================================== */
+
+.toast{
+
+    min-width:320px;
+
+    max-width:420px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:16px;
+
+    padding:16px 20px;
+
+    background:var(--bg-card);
+
+    border:1px solid var(--border-color);
+
+    border-radius:var(--radius-lg);
+
+    backdrop-filter:blur(var(--glass-blur));
+
+    box-shadow:var(--shadow-md);
+
+    animation:toastIn .35s ease;
+
+}
+
+/* ==========================================================
+   Content
+========================================================== */
+
+.toast-content{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    flex:1;
+
+}
+
+.toast-icon{
+
+    font-size:20px;
+
+}
+
+.toast-message{
+
+    color:var(--text-primary);
+
+    font-size:var(--text-md);
+
+}
+
+/* ==========================================================
+   Close Button
+========================================================== */
+
+.toast-close{
+
+    background:none;
+
+    border:none;
+
+    color:var(--text-secondary);
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:var(--transition-normal);
+
+}
+
+.toast-close:hover{
+
+    color:var(--text-primary);
+
+}
+
+/* ==========================================================
+   Variants
+========================================================== */
+
+.toast-success{
+
+    border-left:5px solid var(--success);
+
+}
+
+.toast-error{
+
+    border-left:5px solid var(--danger);
+
+}
+
+.toast-warning{
+
+    border-left:5px solid var(--warning);
+
+}
+
+.toast-info{
+
+    border-left:5px solid var(--brand-primary);
+
+}
+
+/* ==========================================================
+   Animation
+========================================================== */
+
+@keyframes toastIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(100%);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes toastOut{
+
+    from{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+    to{
+
+        opacity:0;
+
+        transform:translateX(100%);
+
+    }
+
+}
+
+.toast-hide{
+
+    animation:toastOut .3s forwards;
+
+}

@@ -1,0 +1,271 @@
+/* ==========================================================
+   SkillSwap V2
+   Component : AI Assistant
+   Version   : 1.0
+========================================================== */
+
+/* ==========================================================
+   Floating Button
+========================================================== */
+
+.ai-toggle{
+
+    position:fixed;
+
+    right:32px;
+
+    bottom:32px;
+
+    width:64px;
+
+    height:64px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--brand-primary);
+
+    color:var(--text-primary);
+
+    cursor:pointer;
+
+    box-shadow:var(--shadow-blue);
+
+    transition:all var(--transition-normal);
+
+    z-index:900;
+
+}
+
+.ai-toggle:hover{
+
+    transform:translateY(-4px) scale(1.05);
+
+}
+
+/* ==========================================================
+   Assistant Panel
+========================================================== */
+
+.ai-panel{
+
+    position:fixed;
+
+    right:32px;
+
+    bottom:112px;
+
+    width:360px;
+
+    height:600px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:var(--bg-secondary);
+
+    border:1px solid var(--border-color);
+
+    border-radius:var(--radius-lg);
+
+    backdrop-filter:blur(var(--glass-blur));
+
+    box-shadow:var(--shadow-lg);
+
+    overflow:hidden;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(30px);
+
+    transition:all var(--transition-normal);
+
+    z-index:900;
+
+}
+
+/* ==========================================================
+   Open State
+========================================================== */
+
+.ai-panel.open{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.ai-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px;
+
+    border-bottom:1px solid var(--border-color);
+
+}
+
+.ai-title{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:var(--text-primary);
+
+}
+
+.ai-close{
+
+    background:none;
+
+    border:none;
+
+    color:var(--text-secondary);
+
+    cursor:pointer;
+
+    font-size:20px;
+
+}
+
+/* ==========================================================
+   Chat Area
+========================================================== */
+
+.ai-body{
+
+    flex:1;
+
+    overflow-y:auto;
+
+    padding:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+/* ==========================================================
+   Message
+========================================================== */
+
+.ai-message{
+
+    max-width:85%;
+
+    padding:14px 16px;
+
+    border-radius:var(--radius-md);
+
+    font-size:14px;
+
+    line-height:1.6;
+
+}
+
+.ai-message.bot{
+
+    align-self:flex-start;
+
+    background:var(--bg-card);
+
+    color:var(--text-primary);
+
+}
+
+.ai-message.user{
+
+    align-self:flex-end;
+
+    background:var(--brand-primary);
+
+    color:white;
+
+}
+
+/* ==========================================================
+   Footer
+========================================================== */
+
+.ai-footer{
+
+    display:flex;
+
+    gap:12px;
+
+    padding:18px;
+
+    border-top:1px solid var(--border-color);
+
+}
+
+.ai-input{
+
+    flex:1;
+
+    height:48px;
+
+    padding:0 18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:var(--radius-pill);
+
+    background:var(--bg-card);
+
+    color:var(--text-primary);
+
+}
+
+.ai-send{
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--brand-primary);
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:all var(--transition-normal);
+
+}
+
+.ai-send:hover{
+
+    transform:scale(1.05);
+
+}

@@ -1,0 +1,75 @@
+/* ==========================================================
+   SkillSwap V2 Reset
+   ========================================================== */
+
+/* Box Model */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* HTML */
+
+html{
+    scroll-behavior:smooth;
+    font-size:16px;
+}
+
+/* Body */
+
+body{
+    min-height:100vh;
+    text-rendering:optimizeLegibility;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+}
+
+/* Images */
+
+img,
+picture{
+    max-width:100%;
+    display:block;
+}
+
+/* Forms */
+
+input,
+button,
+textarea,
+select{
+    font:inherit;
+}
+
+/* Button */
+
+button{
+    cursor:pointer;
+    border:none;
+    background:none;
+}
+
+/* Links */
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+/* List */
+
+ul,
+ol{
+    list-style:none;
+}
+
+/* Table */
+
+table{
+    border-collapse:collapse;
+    border-spacing:0;
+}

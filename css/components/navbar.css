@@ -1,0 +1,205 @@
+/* ==========================================================
+   SkillSwap V2
+   Component : Navbar
+   Version   : 1.0
+========================================================== */
+
+/* ==========================================================
+   Navbar
+========================================================== */
+
+.navbar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+    right:0;
+
+    height:var(--navbar-height);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 32px;
+
+    background:rgba(10,10,10,.75);
+
+    backdrop-filter:blur(var(--glass-blur));
+
+    border-bottom:1px solid var(--border-color);
+
+    z-index:900;
+
+}
+
+/* ==========================================================
+   Left
+========================================================== */
+
+.navbar-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+/* ==========================================================
+   Right
+========================================================== */
+
+.navbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+
+/* ==========================================================
+   Logo
+========================================================== */
+
+.navbar-logo{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:var(--text-primary);
+
+}
+
+/* ==========================================================
+   Navigation
+========================================================== */
+
+.navbar-nav{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+
+}
+
+.nav-link{
+
+    color:var(--text-secondary);
+
+    font-size:15px;
+
+    transition:all var(--transition-normal);
+
+}
+
+.nav-link:hover{
+
+    color:var(--brand-primary);
+
+}
+
+.nav-link.active{
+
+    color:var(--brand-primary);
+
+}
+
+/* ==========================================================
+   Actions
+========================================================== */
+
+.navbar-action{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    transition:all var(--transition-normal);
+
+}
+
+.navbar-action:hover{
+
+    background:var(--bg-card-hover);
+
+}
+
+/* ==========================================================
+   Avatar
+========================================================== */
+
+.navbar-avatar{
+
+    width:44px;
+
+    height:44px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:2px solid var(--border-color);
+
+    cursor:pointer;
+
+    transition:all var(--transition-normal);
+
+}
+
+.navbar-avatar:hover{
+
+    border-color:var(--brand-primary);
+
+    box-shadow:var(--shadow-blue);
+
+}
+
+/* ==========================================================
+   Search
+========================================================== */
+
+.navbar-search{
+
+    width:300px;
+
+    height:44px;
+
+    border-radius:var(--radius-pill);
+
+    background:var(--bg-card);
+
+    border:1px solid var(--border-color);
+
+    padding:0 18px;
+
+    color:var(--text-primary);
+
+    outline:none;
+
+}
+
+.navbar-search:focus{
+
+    border-color:var(--brand-primary);
+
+}

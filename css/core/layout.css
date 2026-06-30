@@ -1,0 +1,245 @@
+/* ==========================================================
+   SkillSwap V2
+   Core : Layout System
+   Version : 1.0
+========================================================== */
+
+/* ==========================================================
+   Container
+========================================================== */
+
+.container{
+
+    width:100%;
+
+    max-width:1280px;
+
+    margin:0 auto;
+
+    padding:0 var(--space-5);
+
+}
+
+.container-fluid{
+
+    width:100%;
+
+    padding:0 var(--space-5);
+
+}
+
+/* ==========================================================
+   Section
+========================================================== */
+
+.section{
+
+    padding:var(--space-10) 0;
+
+}
+
+.section-sm{
+
+    padding:var(--space-7) 0;
+
+}
+
+.section-lg{
+
+    padding:100px 0;
+
+}
+
+/* ==========================================================
+   Main Layout
+========================================================== */
+
+.page{
+
+    min-height:100vh;
+
+    background:var(--bg-primary);
+
+}
+
+.main{
+
+    width:100%;
+
+    min-height:100vh;
+
+}
+
+/* ==========================================================
+   Hero
+========================================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+/* ==========================================================
+   Content
+========================================================== */
+
+.content{
+
+    width:100%;
+
+}
+
+/* ==========================================================
+   Grid
+========================================================== */
+
+.grid{
+
+    display:grid;
+
+    gap:24px;
+
+}
+
+.grid-2{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.grid-3{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+.grid-4{
+
+    grid-template-columns:repeat(4,1fr);
+
+}
+
+/* ==========================================================
+   Auto Grid
+========================================================== */
+
+.grid-auto{
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(280px,1fr));
+
+}
+
+/* ==========================================================
+   Flex
+========================================================== */
+
+.flex-between{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.flex-center{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.flex-column{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+/* ==========================================================
+   Gap
+========================================================== */
+
+.gap-1{
+
+    gap:var(--space-1);
+
+}
+
+.gap-2{
+
+    gap:var(--space-2);
+
+}
+
+.gap-3{
+
+    gap:var(--space-3);
+
+}
+
+.gap-4{
+
+    gap:var(--space-4);
+
+}
+
+.gap-5{
+
+    gap:var(--space-5);
+
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media(max-width:1024px){
+
+    .grid-4{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .grid-2,
+    .grid-3,
+    .grid-4{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .container{
+
+        padding:0 var(--space-4);
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .section{
+
+        padding:var(--space-8) 0;
+
+    }
+
+}
